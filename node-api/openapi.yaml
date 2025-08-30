@@ -1,0 +1,20 @@
+openapi: 3.0.3
+info:
+  title: Node API
+  version: 1.0.0
+paths:
+  /v1/estadisticas:
+    post:
+      summary: Calcula estadísticas y diagonalidad para Q y R
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [Q,R]
+              properties:
+                Q: { type: array, items: { type: array, items: { type: number } } }
+                R: { type: array, items: { type: array, items: { type: number } } }
+      responses:
+        '200': { description: OK }

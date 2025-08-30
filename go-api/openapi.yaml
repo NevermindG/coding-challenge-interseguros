@@ -1,0 +1,22 @@
+openapi: 3.0.3
+info:
+  title: Go API
+  version: 1.0.0
+paths:
+  /v1/factorizacion:
+    post:
+      summary: Factorización QR y envío a Node
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                matrix:
+                  type: array
+                  items:
+                    type: array
+                    items: { type: number }
+      responses:
+        '200': { description: OK }

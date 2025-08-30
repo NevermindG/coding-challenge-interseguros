@@ -1,0 +1,22 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn.lock
+pnpm-lock.yaml
+
+# Go
+/go-api/server
+*.test
+coverage.out
+
+# Docker/Compose
+*.env
+.env.*
+.dockerignore
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
